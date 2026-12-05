@@ -66,6 +66,23 @@
 |:---:|:---:|
 | ![屏蔽词管理](./docs/screenshots/panel-keywords.png) | ![自定义主题](./docs/screenshots/panel-theme.png) |
 
+## 🤝 反馈与贡献
+
+- **发现问题**：评论没被屏蔽、按钮消失、面板异常等，请先在控制台运行 `bwDebug()`，
+  把输出连同**出问题的视频链接**一起发到 [Issues](https://github.com/subvol/bilibili-comment-filter/issues)，
+  有这些信息一般一次就能定位
+- **功能建议 / 使用交流**：欢迎开 [Discussions](https://github.com/subvol/bilibili-comment-filter/discussions)，
+  想加新功能、新站点适配都可以聊
+- **欢迎 PR**：修复、新功能、文档改进都接受，提交前简单说明改动动机即可
+
+### 🙋 关于作者
+
+我是一名初三学生，临近中考，空闲时间很少（基本只有周末能上线），
+所以 Issue / PR 的回复和合并可能延迟几天，请不要着急，看到会第一时间处理。
+
+另外说明：本脚本的代码主要由 GLM 开发编写，我负责提需求、测试和迭代方向——
+如果你发现代码里有写得不妥的地方，欢迎直接提 PR 改进，或者开 Issue 指出来 🙏
+
 
 ## 🛠 技术实现（给开发者）
 
