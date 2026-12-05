@@ -4,6 +4,7 @@
 [![Tampermonkey](https://img.shields.io/badge/Tampermonkey-Required-blue)](https://www.tampermonkey.net/)
 
 一个用于屏蔽 B 站（bilibili.com）评论区指定关键词/用户的油猴脚本。
+无论你是不想看AI大肥鱼还是纯@这类污染评论，这里都能满足你
 
 深度穿透新版评论区 Shadow DOM 结构，图形界面管理屏蔽词，支持自定义主题配色与图标、分词作用域、TXT 导入导出。
 
