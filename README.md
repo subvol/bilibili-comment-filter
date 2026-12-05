@@ -1,6 +1,6 @@
 # 🛡 B站评论区关键词屏蔽（可视化设置·桌面版）
 
-[![Version](https://img.shields.io/badge/version-5.0-fb7299)](./release-notes/v5.0.md)
+[![Version](https://img.shields.io/badge/version-5.1-fb7299)](./release-notes/v5.1.md)
 [![Tampermonkey](https://img.shields.io/badge/Tampermonkey-Required-blue)](https://www.tampermonkey.net/)
 
 一个用于屏蔽 B 站（bilibili.com）评论区指定关键词/用户的油猴脚本。
@@ -56,6 +56,17 @@
 ### 自定义主题
 切换到「主题」页：取色器调配色实时生效；图标框粘贴 base64 图片地址或输入 emoji，点「应用图标」。
 
+## 📸 效果预览
+
+| 屏蔽效果 | 屏蔽效果 |
+|:---:|:---:|
+| ![屏蔽效果1](./docs/screenshots/blocked-1.png) | ![屏蔽效果2](./docs/screenshots/blocked-2.png) |
+
+| 设置界面 | 设置界面 |
+|:---:|:---:|
+| ![屏蔽词管理](./docs/screenshots/panel-keywords.png) | ![自定义主题](./docs/screenshots/panel-theme.png) |
+
+
 ## 🛠 技术实现（给开发者）
 
 B 站新版评论区是多层嵌套的 Shadow DOM（Web Components）：
@@ -92,8 +103,13 @@ bili-comments
 **Q：按钮出现了但评论没被屏蔽？**
 A：先滚动到评论区让评论加载出来。仍不生效则控制台运行 `bwDebug()`，把输出发到 Issues。
 
-**Q：「仅用户名」屏蔽不生效？**
-A：用户名提取依赖 `bili-comment-user-info` 组件结构，B 站改版可能失效。可临时把该词改为「全部」范围兜底。
+~~**Q：「仅用户名」屏蔽不生效？**~~
+~~A：……可临时把该词改为「全部」范围兜底。~~
+
+**Q：屏蔽词加了但评论没消失？**
+A：先滚动到评论区让评论加载出来；仍不生效则控制台运行 `bwDebug()`，
+把输出发到 Issues（重点看「首个评论文本样本」是否有内容）。
+
 
 **Q：手机能用吗？**
 A：当前只适配桌面版网页，未做移动端专项适配。
