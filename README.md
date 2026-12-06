@@ -35,12 +35,12 @@
 - 已安装 [Tampermonkey](https://www.tampermonkey.net/) 扩展
 
 ### 方式一：一键安装（推荐）
-👉 [点击安装 v5.0](https://github.com/subvol/bilibili-comment-filter/blob/main/v5.0/v5.0.user.js)
+👉 [点击安装最新版](https://github.com/subvol/bilibili-comment-filter/releases/latest)
 
 > Chrome/Edge 若无法直接跳转安装：扩展管理 → Tampermonkey → 详情 → 允许访问 raw.githubusercontent.com；或开启浏览器开发者模式后重试。
 
 ### 方式二：手动安装
-1. 打开 [v5.0.user.js](./v5.0/v5.0.user.js)，复制全部代码
+1. 打开 最新版本的仓库文件夹，复制版本.user.js全部代码
 2. Tampermonkey → 添加新脚本 → 粘贴 → `Ctrl+S` 保存
 3. 打开任意 B 站视频页，左上角出现 🛡 按钮即安装成功
 
